@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Computed outputs — regenerate locally; kept out of the repo
+data/
+*.dat
+*.npz
+*.png
+decay_values.txt
+output_values.txt
+out_values.txt
+hyperpotential.txt
